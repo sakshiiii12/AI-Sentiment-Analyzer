@@ -1,34 +1,52 @@
-````markdown id="n7gq3e"
-# 💬 Sentiment Analysis Web App
+# 💬 AI Sentiment Analyzer
 
-This is a Machine Learning based Sentiment Analysis Web Application built using Python and Streamlit.
+A Machine Learning based Sentiment Analysis Web App built using Python and Streamlit.
 
-The app predicts whether a user comment is:
+The application predicts whether a user comment is:
 
 - 😊 Positive
 - 😠 Negative
 
 ---
 
-# 🚀 Technologies Used
+# 🌐 Live Demo
+
+👉 [Open Web App](https://ai-sentiment-analyzer-mhuq4zyqm78h4gg6rt5mbf.streamlit.app/)
+
+---
+
+# 🚀 Features
+
+- Beautiful Streamlit UI
+- Real-time Sentiment Prediction
+- Confidence Score Display
+- NLP Text Preprocessing
+- TF-IDF Vectorization
+- Logistic Regression Model
+
+---
+
+# 🛠️ Technologies Used
 
 - Python
 - Streamlit
 - Pandas
+- NumPy
 - NLTK
 - Scikit-learn
-- TF-IDF Vectorizer
-- Logistic Regression
+- Joblib
 
 ---
 
 # 📂 Project Structure
 
 ```bash
-project/
+NLP_Project/
 │
 ├── app.py
 ├── train.py
+├── requirements.txt
+├── README.md
 │
 ├── data/
 │   ├── positive.csv
@@ -37,32 +55,34 @@ project/
 ├── model/
 │   ├── model.pkl
 │   └── vectorizer.pkl
-````
+```
 
 ---
 
-# ⚙️ Install Required Libraries
+# ⚙️ Installation
+
+## Install Required Libraries
 
 ```bash
-pip install pandas numpy nltk scikit-learn streamlit joblib
+pip install -r requirements.txt
 ```
 
 ---
 
 # 🧠 Train the Model
 
-Run:
+Run the following command:
 
 ```bash
 python train.py
 ```
 
-This will save:
+This will:
 
-* model.pkl
-* vectorizer.pkl
-
-inside the `model/` folder.
+- Clean the text data
+- Train the model
+- Save the trained model
+- Save the TF-IDF vectorizer
 
 ---
 
@@ -74,19 +94,17 @@ streamlit run app.py
 
 ---
 
-# ✨ Features
+# 🧪 Example Comments
 
-* User Friendly Interface
-* Real-time Prediction
-* Positive/Negative Detection
-* Confidence Score
-* Beautiful Streamlit UI
+## Positive
 
----
-
-# 👩‍💻 Author
-
-Sakshi Yadav
-
+```text
+I really love this product
 ```
+
+## Negative
+
+```text
+This is the worst service ever
 ```
+````
