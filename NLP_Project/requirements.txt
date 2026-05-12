@@ -6,5 +6,3 @@ scikit-learn
 nltk 
 streamlit 
 joblib 
-Install libraries: 
-pip install -r requirements.txt
