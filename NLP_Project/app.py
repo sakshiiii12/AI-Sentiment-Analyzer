@@ -6,7 +6,7 @@ import streamlit as st
 import joblib
 import nltk
 import re
-
+from utils import clean_text
 from nltk.corpus import stopwords
 from nltk.stem.porter import PorterStemmer
 
